@@ -257,7 +257,7 @@ bool readCard(char *uid) {
 // LED brightness follows the room light (LDR).
 // If the LED gets BRIGHTER in the dark, swap 40 and 255 below.
 void setColor(int r, int g, int b) {
-  int brightness = map(ldrRaw, 0, 1023, 40, 255);
+  int brightness = map(ldrRaw, 0, 1023, 10, 255);
   r = (long)r * brightness / 255;
   g = (long)g * brightness / 255;
   b = (long)b * brightness / 255;
