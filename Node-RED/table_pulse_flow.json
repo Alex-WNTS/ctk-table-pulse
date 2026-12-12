@@ -1,0 +1,1303 @@
+[
+    {
+        "id": "80df95a65494af23",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "a1b2c3d4tp000001",
+        "type": "tab",
+        "label": "Table Pulse",
+        "disabled": false,
+        "info": "Table Pulse - Arduino Nano to Node-RED dashboard (CTK semester project)"
+    },
+    {
+        "id": "a1b2c3d4tp000002",
+        "type": "serial-port",
+        "name": "Arduino Nano",
+        "serialport": "COM4",
+        "serialbaud": "9600",
+        "databits": "8",
+        "parity": "none",
+        "stopbits": "1",
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "\\n",
+        "responsetimeout": "10000"
+    },
+    {
+        "id": "tab0001tp0000000",
+        "type": "ui_tab",
+        "name": "Live floor",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "tab0002tp0000000",
+        "type": "ui_tab",
+        "name": "Service stats",
+        "icon": "show_chart",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "tab0003tp0000000",
+        "type": "ui_tab",
+        "name": "Settings",
+        "icon": "settings",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "grp0004tp0000000",
+        "type": "ui_group",
+        "name": "Table 1",
+        "tab": "tab0001tp0000000",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp0005tp0000000",
+        "type": "ui_group",
+        "name": "Sensors",
+        "tab": "tab0001tp0000000",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp0006tp0000000",
+        "type": "ui_group",
+        "name": "Response times",
+        "tab": "tab0002tp0000000",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp0007tp0000000",
+        "type": "ui_group",
+        "name": "Calls & events",
+        "tab": "tab0002tp0000000",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp0008tp0000000",
+        "type": "ui_group",
+        "name": "Wait thresholds",
+        "tab": "tab0003tp0000000",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp0009tp0000000",
+        "type": "ui_group",
+        "name": "Table controls",
+        "tab": "tab0003tp0000000",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c52ba704d450fce4",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#0eb8c0",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "cmt0010tp0000000",
+        "type": "comment",
+        "z": "a1b2c3d4tp000001",
+        "name": "1. Arduino in: validate every line with a regex",
+        "info": "",
+        "x": 190,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "gau0011tp0000000",
+        "type": "ui_gauge",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "group": "grp0005tp0000000",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Distance",
+        "label": "cm",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "200",
+        "colors": [
+            "#2e9e44",
+            "#c9a227",
+            "#6b5d52"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 870,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "gau0012tp0000000",
+        "type": "ui_gauge",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "group": "grp0005tp0000000",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Light (raw 0-1023)",
+        "label": "raw",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "1023",
+        "colors": [
+            "#3a2f26",
+            "#c9a227",
+            "#f3e9dc"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 890,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "gau0013tp0000000",
+        "type": "ui_gauge",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "group": "grp0005tp0000000",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Light (%)",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#3a2f26",
+            "#c9a227",
+            "#f3e9dc"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 870,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "fn0014tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Sensor values",
+        "func": "// Sensor values for the gauges + remember if the table is occupied.\nconst d = msg.payload;\nconst now = Date.now();\n\n// Occupancy: remember WHEN the table became occupied\nconst wasOccupied = flow.get(\"occupied\") || false;\nif (d.occupied && !wasOccupied) flow.set(\"occupiedSince\", now);\nif (!d.occupied) flow.set(\"occupiedSince\", null);\nflow.set(\"occupied\", d.occupied);\n\n// LDR: raw value (0-1023) converted to a percentage (0-100)\nconst percent = Math.round(d.ldrRaw / 1023 * 100);\n\nreturn [\n    { payload: Math.min(d.distance, 200) },  // distance gauge (999 = nothing in range)\n    { payload: d.ldrRaw },                   // LDR raw gauge\n    { payload: percent }                     // LDR % gauge\n];\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 140,
+        "wires": [
+            [
+                "gau0011tp0000000"
+            ],
+            [
+                "gau0012tp0000000"
+            ],
+            [
+                "gau0013tp0000000"
+            ]
+        ]
+    },
+    {
+        "id": "txt0015tp0000000",
+        "type": "ui_text",
+        "z": "a1b2c3d4tp000001",
+        "group": "grp0006tp0000000",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Average (last 10)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 900,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "txt0016tp0000000",
+        "type": "ui_text",
+        "z": "a1b2c3d4tp000001",
+        "group": "grp0006tp0000000",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Fastest",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 870,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "txt0017tp0000000",
+        "type": "ui_text",
+        "z": "a1b2c3d4tp000001",
+        "group": "grp0006tp0000000",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Slowest",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 870,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "txt0018tp0000000",
+        "type": "ui_text",
+        "z": "a1b2c3d4tp000001",
+        "group": "grp0006tp0000000",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Calls over max",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 890,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "txt0019tp0000000",
+        "type": "ui_text",
+        "z": "a1b2c3d4tp000001",
+        "group": "grp0006tp0000000",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Trend",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 860,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "cht0020tp0000000",
+        "type": "ui_chart",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "group": "grp0006tp0000000",
+        "order": 6,
+        "width": 0,
+        "height": 5,
+        "label": "Response time per call (s)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "No calls yet",
+        "dot": true,
+        "ymin": "0",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "20",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#c9a227",
+            "#2e9e44",
+            "#e8890c",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 920,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cht0021tp0000000",
+        "type": "ui_chart",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "group": "grp0007tp0000000",
+        "order": 1,
+        "width": 0,
+        "height": 4,
+        "label": "Calls per type",
+        "chartType": "bar",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "No calls yet",
+        "dot": true,
+        "ymin": "0",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "20",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#c9a227",
+            "#2e9e44",
+            "#e8890c",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 890,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "tpl0022tp0000000",
+        "type": "ui_template",
+        "z": "a1b2c3d4tp000001",
+        "group": "grp0007tp0000000",
+        "name": "Event log",
+        "order": 2,
+        "width": "6",
+        "height": "6",
+        "format": "<div>\n  <div class=\"tp-empty\" ng-if=\"!msg.payload || msg.payload.length === 0\">No events yet</div>\n  <div class=\"tp-event\" ng-repeat=\"e in msg.payload\">\n    <span class=\"tp-time\">{{e.time}}</span>{{e.text}}\n  </div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 880,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dbg0023tp0000000",
+        "type": "debug",
+        "z": "a1b2c3d4tp000001",
+        "name": "Invalid lines",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "fn0024tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Call event",
+        "func": "// A guest pressed a button: start the wait timer and count the call.\nconst now = Date.now();\nconst type = msg.payload.type;   // \"SERVICE\" or \"BILL\"\n\nflow.set(\"state\", \"CALLED\");\nflow.set(\"callStart\", now);\nflow.set(\"callType\", type);\n\n// Count calls per type\nconst calls = flow.get(\"calls\") || { SERVICE: 0, BILL: 0 };\ncalls[type]++;\nflow.set(\"calls\", calls);\n\n// Add to the event log (newest first, max 10)\nconst events = flow.get(\"events\") || [];\nevents.unshift({\n    time: new Date(now).toLocaleTimeString(\"nl-BE\"),\n    text: type === \"BILL\" ? \"Guest asked for the bill\" : \"Guest called a server\"\n});\nif (events.length > 10) events.pop();\nflow.set(\"events\", events);\n\nreturn [\n    { payload: [{ series: [\"Calls\"], data: [[calls.SERVICE, calls.BILL]], labels: [\"Service\", \"Bill\"] }] },\n    { payload: events }\n];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 320,
+        "wires": [
+            [
+                "cht0021tp0000000"
+            ],
+            [
+                "tpl0022tp0000000"
+            ]
+        ]
+    },
+    {
+        "id": "fn0025tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Statistics (server arrived)",
+        "func": "// The server tapped the RFID badge: update all statistics.\nconst now = Date.now();\nconst wait = msg.payload.wait;\nconst uid = msg.payload.uid;\n// RFID badge -> server name\nconst SERVERS = {\n    \"CCD30102\": \"Alex\",\n    \"E5EF2A07\": \"Anthony\"\n};\nconst name = SERVERS[uid] || \"Unknown badge (\" + uid + \")\";\nconst maxS = flow.get(\"maxS\") || 60;\n\nflow.set(\"state\", \"IDLE\");\nflow.set(\"lastVisit\", now);\n\nlet s = flow.get(\"stats\") || { waits: [], fastest: null, slowest: null, overMax: 0, prevAvg: null };\nconst time = new Date(now).toLocaleTimeString(\"nl-BE\");\n\n// Rolling list of the last 10 wait times\ns.waits.push(wait);\nif (s.waits.length > 10) s.waits.shift();\n\n// Fastest / slowest with timestamp\nif (s.fastest === null || wait < s.fastest.wait) s.fastest = { wait: wait, time: time };\nif (s.slowest === null || wait > s.slowest.wait) s.slowest = { wait: wait, time: time };\n\n// Too late?\nconst late = wait >= maxS;\nif (late) s.overMax++;\n\n// Rolling average + trend (compared to the previous average)\nconst avg = s.waits.reduce((a, b) => a + b, 0) / s.waits.length;\nlet trend = \"→ stable\";\nif (s.prevAvg !== null) {\n    if (avg > s.prevAvg + 1) trend = \"↑ rising (slower service)\";\n    else if (avg < s.prevAvg - 1) trend = \"↓ falling (faster service)\";\n}\ns.prevAvg = avg;\nflow.set(\"stats\", s);\n\n// Event log\nconst events = flow.get(\"events\") || [];\nevents.unshift({\n    time: time,\n    text: name + \" arrived after \" + wait + \"s\" + (late ? \" (too late!)\" : \"\")\n});\nif (events.length > 10) events.pop();\nflow.set(\"events\", events);\n\nreturn [\n    { payload: avg.toFixed(1) + \" s (\" + s.waits.length + \" calls)\" },\n    { payload: s.fastest.wait + \" s at \" + s.fastest.time },\n    { payload: s.slowest.wait + \" s at \" + s.slowest.time },\n    { payload: s.overMax },\n    { payload: trend },\n    { topic: \"Response time\", payload: wait },\n    { payload: events }\n];\n",
+        "outputs": 7,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 480,
+        "wires": [
+            [
+                "txt0015tp0000000"
+            ],
+            [
+                "txt0016tp0000000"
+            ],
+            [
+                "txt0017tp0000000"
+            ],
+            [
+                "txt0018tp0000000"
+            ],
+            [
+                "txt0019tp0000000"
+            ],
+            [
+                "cht0020tp0000000"
+            ],
+            [
+                "tpl0022tp0000000"
+            ]
+        ]
+    },
+    {
+        "id": "fn0026tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Parse & validate (regex)",
+        "func": "// Every line from the Arduino comes in here.\n// A regex checks that the line has the right format, then it is sent\n// to the right output. Anything that does not match goes to output 4.\nconst line = String(msg.payload).trim();\nif (line === \"\") return null;\n\n// DATA,<distance_cm>,<ldr_raw>,<occupied 0/1>\nlet m = line.match(/^DATA,(\\d{1,3}),(\\d{1,4}),([01])$/);\nif (m) {\n    msg.payload = {\n        distance: Number(m[1]),\n        ldrRaw: Number(m[2]),\n        occupied: m[3] === \"1\"\n    };\n    return [msg, null, null, null];\n}\n\n// EVT,CALL,SERVICE  or  EVT,CALL,BILL\nm = line.match(/^EVT,CALL,(SERVICE|BILL)$/);\nif (m) {\n    msg.payload = { type: m[1] };\n    return [null, msg, null, null];\n}\n\n// EVT,ARRIVE,<uid_hex>,<wait_s>\nm = line.match(/^EVT,ARRIVE,([0-9A-F]{2,20}),(\\d{1,5})$/);\nif (m) {\n    msg.payload = { uid: m[1], wait: Number(m[2]) };\n    return [null, null, msg, null];\n}\n\n// Not valid\nmsg.payload = \"Invalid line: \" + line;\nreturn [null, null, null, msg];\n",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 160,
+        "wires": [
+            [
+                "fn0014tp00000000"
+            ],
+            [
+                "fn0024tp00000000"
+            ],
+            [
+                "fn0025tp00000000"
+            ],
+            [
+                "dbg0023tp0000000"
+            ]
+        ]
+    },
+    {
+        "id": "sin0027tp0000000",
+        "type": "serial in",
+        "z": "a1b2c3d4tp000001",
+        "name": "Arduino in",
+        "serial": "a1b2c3d4tp000002",
+        "x": 110,
+        "y": 160,
+        "wires": [
+            [
+                "fn0026tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "cmt0028tp0000000",
+        "type": "comment",
+        "z": "a1b2c3d4tp000001",
+        "name": "Test without Arduino: click these",
+        "info": "",
+        "x": 140,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "inj0029tp0000000",
+        "type": "inject",
+        "z": "a1b2c3d4tp000001",
+        "name": "DATA,34,612,1",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "0.1",
+        "topic": "",
+        "payload": "DATA,34,612,1",
+        "payloadType": "str",
+        "x": 120,
+        "y": 280,
+        "wires": [
+            [
+                "fn0026tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "inj0030tp0000000",
+        "type": "inject",
+        "z": "a1b2c3d4tp000001",
+        "name": "EVT,CALL,SERVICE",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "0.1",
+        "topic": "",
+        "payload": "EVT,CALL,SERVICE",
+        "payloadType": "str",
+        "x": 130,
+        "y": 320,
+        "wires": [
+            [
+                "fn0026tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "inj0031tp0000000",
+        "type": "inject",
+        "z": "a1b2c3d4tp000001",
+        "name": "EVT,CALL,BILL",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "0.1",
+        "topic": "",
+        "payload": "EVT,CALL,BILL",
+        "payloadType": "str",
+        "x": 120,
+        "y": 360,
+        "wires": [
+            [
+                "fn0026tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "inj0032tp0000000",
+        "type": "inject",
+        "z": "a1b2c3d4tp000001",
+        "name": "EVT,ARRIVE,A1B2C3D4,23",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "0.1",
+        "topic": "",
+        "payload": "EVT,ARRIVE,A1B2C3D4,23",
+        "payloadType": "str",
+        "x": 150,
+        "y": 400,
+        "wires": [
+            [
+                "fn0026tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "inj0033tp0000000",
+        "type": "inject",
+        "z": "a1b2c3d4tp000001",
+        "name": "bad line",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "0.1",
+        "topic": "",
+        "payload": "HELLO,123",
+        "payloadType": "str",
+        "x": 100,
+        "y": 440,
+        "wires": [
+            [
+                "fn0026tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "cmt0034tp0000000",
+        "type": "comment",
+        "z": "a1b2c3d4tp000001",
+        "name": "2. Service statistics",
+        "info": "",
+        "x": 140,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "fn0035tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Reset statistics",
+        "func": "// Reset button: clear all statistics.\nflow.set(\"stats\", { waits: [], fastest: null, slowest: null, overMax: 0, prevAvg: null });\nflow.set(\"calls\", { SERVICE: 0, BILL: 0 });\nflow.set(\"events\", []);\nflow.set(\"lastVisit\", null);\n\nreturn [\n    { payload: \"-\" },\n    { payload: \"-\" },\n    { payload: \"-\" },\n    { payload: 0 },\n    { payload: \"-\" },\n    { payload: [] },   // empty array clears the line chart\n    { payload: [{ series: [\"Calls\"], data: [[0, 0]], labels: [\"Service\", \"Bill\"] }] },\n    { payload: [] }\n];\n",
+        "outputs": 8,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 640,
+        "wires": [
+            [
+                "txt0015tp0000000"
+            ],
+            [
+                "txt0016tp0000000"
+            ],
+            [
+                "txt0017tp0000000"
+            ],
+            [
+                "txt0018tp0000000"
+            ],
+            [
+                "txt0019tp0000000"
+            ],
+            [
+                "cht0020tp0000000"
+            ],
+            [
+                "cht0021tp0000000"
+            ],
+            [
+                "tpl0022tp0000000"
+            ]
+        ]
+    },
+    {
+        "id": "btn0036tp0000000",
+        "type": "ui_button",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "group": "grp0007tp0000000",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Reset statistics",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "reset",
+        "payloadType": "str",
+        "topic": "reset",
+        "topicType": "str",
+        "x": 150,
+        "y": 640,
+        "wires": [
+            [
+                "fn0035tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "cmt0037tp0000000",
+        "type": "comment",
+        "z": "a1b2c3d4tp000001",
+        "name": "3. Live table card (updates every second)",
+        "info": "",
+        "x": 190,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "tpl0038tp0000000",
+        "type": "ui_template",
+        "z": "a1b2c3d4tp000001",
+        "group": "grp0004tp0000000",
+        "name": "Table card",
+        "order": 1,
+        "width": "6",
+        "height": "5",
+        "format": "<div class=\"tp-card\" ng-style=\"{'border-left-color': msg.payload.color}\">\n  <div class=\"tp-status\">\n    <span class=\"tp-dot\" ng-style=\"{'background-color': msg.payload.color}\"></span>\n    {{msg.payload.status}}\n  </div>\n  <div class=\"tp-wait\" ng-style=\"{'color': msg.payload.color}\">{{msg.payload.wait}}</div>\n  <div class=\"tp-row\"><span>Table</span><b>{{msg.payload.occupied}}</b></div>\n  <div class=\"tp-row\"><span>Occupied for</span><b>{{msg.payload.occTime}}</b></div>\n  <div class=\"tp-row\"><span>Last server visit</span><b>{{msg.payload.sinceVisit}}</b></div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 560,
+        "y": 760,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fn0039tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Build table card",
+        "func": "// Runs every second: builds the \"Table 1\" card on the Live floor tab.\nconst now = Date.now();\nconst state = flow.get(\"state\") || \"IDLE\";\nconst warnS = flow.get(\"warnS\") || 30;\nconst maxS = flow.get(\"maxS\") || 60;\n\nconst card = {};\n\nif (state === \"CALLED\") {\n    const wait = Math.floor((now - flow.get(\"callStart\")) / 1000);\n    card.status = flow.get(\"callType\") === \"BILL\" ? \"Wants the bill\" : \"Calling a server\";\n    card.wait = fmt(wait);\n    if (wait < warnS)      card.color = \"#2e9e44\";   // green\n    else if (wait < maxS)  card.color = \"#e8890c\";   // orange\n    else                   card.color = \"#d63a2f\";   // red\n} else {\n    card.status = \"No call\";\n    card.wait = \"-\";\n    card.color = \"#6b5d52\";\n}\n\nconst occupied = flow.get(\"occupied\") || false;\nconst since = flow.get(\"occupiedSince\");\ncard.occupied = occupied ? \"Occupied\" : \"Free\";\ncard.occTime = occupied && since ? fmt(Math.floor((now - since) / 1000)) : \"-\";\n\nconst lastVisit = flow.get(\"lastVisit\");\ncard.sinceVisit = lastVisit ? fmt(Math.floor((now - lastVisit) / 1000)) + \" ago\" : \"No visit yet\";\n\nreturn { payload: card };\n\n// seconds -> \"1m 05s\" or \"42s\"\nfunction fmt(sec) {\n    const m = Math.floor(sec / 60);\n    const s = sec % 60;\n    return m > 0 ? m + \"m \" + String(s).padStart(2, \"0\") + \"s\" : s + \"s\";\n}\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 760,
+        "wires": [
+            [
+                "tpl0038tp0000000"
+            ]
+        ]
+    },
+    {
+        "id": "inj0040tp0000000",
+        "type": "inject",
+        "z": "a1b2c3d4tp000001",
+        "name": "every 1 s",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 760,
+        "wires": [
+            [
+                "fn0039tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "cmt0041tp0000000",
+        "type": "comment",
+        "z": "a1b2c3d4tp000001",
+        "name": "4. Settings: commands to the Arduino",
+        "info": "",
+        "x": 170,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "sout0042tp000000",
+        "type": "serial out",
+        "z": "a1b2c3d4tp000001",
+        "name": "Arduino out",
+        "serial": "a1b2c3d4tp000002",
+        "x": 870,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "txt0043tp0000000",
+        "type": "ui_text",
+        "z": "a1b2c3d4tp000001",
+        "group": "grp0008tp0000000",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Last command",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 880,
+        "y": 1000,
+        "wires": []
+    },
+    {
+        "id": "txt0044tp0000000",
+        "type": "ui_text",
+        "z": "a1b2c3d4tp000001",
+        "group": "grp0009tp0000000",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Last command",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 880,
+        "y": 1100,
+        "wires": []
+    },
+    {
+        "id": "fn0045tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Build THR command",
+        "func": "// A slider was moved: check the values and send THR to the Arduino.\nlet warnS = flow.get(\"warnS\") || 30;\nlet maxS = flow.get(\"maxS\") || 60;\n\nif (msg.topic === \"warn\") warnS = Number(msg.payload);\nif (msg.topic === \"max\") maxS = Number(msg.payload);\n\nif (maxS <= warnS) {\n    return [null, { payload: \"⚠ Max must be higher than warn\" }];\n}\n\nflow.set(\"warnS\", warnS);\nflow.set(\"maxS\", maxS);\n\nreturn [\n    { payload: \"THR,\" + warnS + \",\" + maxS },\n    { payload: \"Orange after \" + warnS + \"s, red after \" + maxS + \"s\" }\n];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 960,
+        "wires": [
+            [
+                "sout0042tp000000"
+            ],
+            [
+                "txt0043tp0000000"
+            ]
+        ]
+    },
+    {
+        "id": "sld0046tp0000000",
+        "type": "ui_slider",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "label": "Orange after (s)",
+        "tooltip": "",
+        "group": "grp0008tp0000000",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "end",
+        "topic": "warn",
+        "topicType": "str",
+        "min": "5",
+        "max": "120",
+        "step": "5",
+        "className": "",
+        "x": 360,
+        "y": 940,
+        "wires": [
+            [
+                "fn0045tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "sld0047tp0000000",
+        "type": "ui_slider",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "label": "Red after (s)",
+        "tooltip": "",
+        "group": "grp0008tp0000000",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "end",
+        "topic": "max",
+        "topicType": "str",
+        "min": "10",
+        "max": "300",
+        "step": "5",
+        "className": "",
+        "x": 350,
+        "y": 980,
+        "wires": [
+            [
+                "fn0045tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "fn0048tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Default thresholds",
+        "func": "// Runs once after deploy (after the Arduino has restarted).\n// Sets the default thresholds on the sliders AND on the Arduino.\nconst warnS = flow.get(\"warnS\") || 30;\nconst maxS = flow.get(\"maxS\") || 60;\nflow.set(\"warnS\", warnS);\nflow.set(\"maxS\", maxS);\nflow.set(\"state\", \"IDLE\");\n\nreturn [\n    { payload: warnS },                          // warn slider\n    { payload: maxS },                           // max slider\n    { payload: \"THR,\" + warnS + \",\" + maxS }     // to Arduino\n];\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 880,
+        "wires": [
+            [
+                "sld0046tp0000000"
+            ],
+            [
+                "sld0047tp0000000"
+            ],
+            [
+                "sout0042tp000000"
+            ]
+        ]
+    },
+    {
+        "id": "inj0049tp0000000",
+        "type": "inject",
+        "z": "a1b2c3d4tp000001",
+        "name": "on deploy (after 4 s)",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "4",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 160,
+        "y": 880,
+        "wires": [
+            [
+                "fn0048tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "fn0050tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Build MSG command",
+        "func": "// Text field: send a message to the LCD (max 16 characters).\nconst text = String(msg.payload).trim().substring(0, 16);\nif (text === \"\") return null;\n\nreturn [\n    { payload: \"MSG,\" + text },\n    { payload: \"LCD shows: \" + text }\n];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 1060,
+        "wires": [
+            [
+                "sout0042tp000000"
+            ],
+            [
+                "txt0044tp0000000"
+            ]
+        ]
+    },
+    {
+        "id": "tin0051tp0000000",
+        "type": "ui_text_input",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "label": "LCD message (max 16)",
+        "tooltip": "Press Enter to send",
+        "group": "grp0009tp0000000",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "mode": "text",
+        "delay": "0",
+        "topic": "msg",
+        "sendOnBlur": false,
+        "className": "",
+        "topicType": "str",
+        "x": 360,
+        "y": 1060,
+        "wires": [
+            [
+                "fn0050tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "fn0052tp00000000",
+        "type": "function",
+        "z": "a1b2c3d4tp000001",
+        "name": "Build RST command",
+        "func": "// Reset table button: back to IDLE on the Arduino and in Node-RED.\nflow.set(\"state\", \"IDLE\");\nflow.set(\"callStart\", null);\n\nreturn [\n    { payload: \"RST\" },\n    { payload: \"Table reset\" }\n];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 1120,
+        "wires": [
+            [
+                "sout0042tp000000"
+            ],
+            [
+                "txt0044tp0000000"
+            ]
+        ]
+    },
+    {
+        "id": "btn0053tp0000000",
+        "type": "ui_button",
+        "z": "a1b2c3d4tp000001",
+        "name": "",
+        "group": "grp0009tp0000000",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Reset table",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "rst",
+        "payloadType": "str",
+        "topic": "rst",
+        "topicType": "str",
+        "x": 340,
+        "y": 1120,
+        "wires": [
+            [
+                "fn0052tp00000000"
+            ]
+        ]
+    },
+    {
+        "id": "cmt0054tp0000000",
+        "type": "comment",
+        "z": "a1b2c3d4tp000001",
+        "name": "5. Restaurant style (custom CSS)",
+        "info": "",
+        "x": 160,
+        "y": 1200,
+        "wires": []
+    },
+    {
+        "id": "css0055tp0000000",
+        "type": "ui_template",
+        "z": "a1b2c3d4tp000001",
+        "group": "",
+        "name": "Restaurant style CSS",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    /* ===== Table Pulse - restaurant style ===== */\n\n    /* Page background */\n    body.nr-dashboard-theme,\n    .nr-dashboard-theme md-content {\n        background-color: #1c1714 !important;\n    }\n\n    /* Top bar */\n    .nr-dashboard-theme md-toolbar {\n        background-color: #2b211b !important;\n        border-bottom: 2px solid #c9a227;\n    }\n\n    .nr-dashboard-theme md-toolbar,\n    .nr-dashboard-theme md-toolbar h1,\n    .nr-dashboard-theme md-toolbar md-icon,\n    .nr-dashboard-theme md-toolbar i {\n        color: #f3e9dc !important;\n    }\n\n    .nr-dashboard-theme md-toolbar h1 {\n        font-family: Georgia, \"Times New Roman\", serif;\n        letter-spacing: 1px;\n    }\n\n    /* Side menu */\n    .nr-dashboard-theme md-sidenav,\n    .nr-dashboard-theme md-sidenav md-content,\n    .nr-dashboard-theme md-sidenav md-list {\n        background-color: #2b211b !important;\n    }\n\n    .nr-dashboard-theme md-sidenav md-list-item,\n    .nr-dashboard-theme md-sidenav .md-button {\n        background-color: transparent !important;\n        color: #f3e9dc !important;\n    }\n\n    .nr-dashboard-theme md-sidenav p,\n    .nr-dashboard-theme md-sidenav span {\n        color: #f3e9dc !important;\n    }\n\n    .nr-dashboard-theme md-sidenav md-icon,\n    .nr-dashboard-theme md-sidenav i {\n        color: #c9a227 !important;\n    }\n\n    .nr-dashboard-theme md-sidenav md-list-item:hover,\n    .nr-dashboard-theme md-sidenav md-list-item.selected {\n        background-color: #3a2f26 !important;\n    }\n\n    /* Group cards */\n    .nr-dashboard-theme ui-card-panel {\n        background-color: #262019 !important;\n        border: 1px solid #3a2f26;\n        border-radius: 10px;\n    }\n\n    .nr-dashboard-theme ui-card-panel p.nr-dashboard-cardtitle {\n        color: #c9a227 !important;\n        opacity: 1 !important;\n        font-family: Georgia, \"Times New Roman\", serif;\n        font-size: 17px;\n    }\n\n    /* Widgets inside the cards: no grey boxes, light text */\n    .nr-dashboard-theme ui-card-panel md-card {\n        background-color: transparent !important;\n        color: #f3e9dc !important;\n    }\n\n    .nr-dashboard-theme .nr-dashboard-gauge text {\n        fill: #f3e9dc !important;\n    }\n\n    /* Buttons (only inside cards, not the menu) */\n    .nr-dashboard-theme ui-card-panel .md-button {\n        background-color: #c9a227 !important;\n        color: #1c1714 !important;\n        font-weight: bold;\n        border-radius: 6px;\n    }\n\n    .nr-dashboard-theme ui-card-panel .md-button:hover {\n        background-color: #e0b93a !important;\n    }\n\n    /* Sliders and text input in gold */\n    .nr-dashboard-theme md-slider .md-track-fill,\n    .nr-dashboard-theme md-slider .md-thumb:after {\n        background-color: #c9a227 !important;\n        border-color: #c9a227 !important;\n    }\n\n    .nr-dashboard-theme md-input-container input {\n        color: #f3e9dc !important;\n        border-color: #c9a227 !important;\n    }\n\n    .nr-dashboard-theme md-input-container label {\n        color: #b8a898 !important;\n    }\n\n    /* Table card */\n    .tp-card {\n        border-left: 6px solid #6b5d52;\n        padding: 10px 14px;\n        border-radius: 6px;\n        background: #1f1915;\n    }\n\n    .tp-status {\n        font-size: 18px;\n        display: flex;\n        align-items: center;\n        gap: 10px;\n    }\n\n    .tp-dot {\n        width: 16px;\n        height: 16px;\n        border-radius: 50%;\n        display: inline-block;\n    }\n\n    .tp-wait {\n        font-size: 46px;\n        font-weight: bold;\n        margin: 6px 0 10px;\n        font-family: Georgia, serif;\n    }\n\n    .tp-row {\n        display: flex;\n        justify-content: space-between;\n        padding: 4px 0;\n        border-top: 1px solid #3a2f26;\n        font-size: 15px;\n    }\n\n    .tp-row span {\n        color: #b8a898;\n    }\n\n    /* Event log */\n    .tp-event {\n        padding: 5px 0;\n        border-bottom: 1px solid #3a2f26;\n        font-size: 14px;\n    }\n\n    .tp-time {\n        color: #c9a227;\n        margin-right: 8px;\n        font-family: monospace;\n    }\n\n    .tp-empty {\n        color: #b8a898;\n        font-style: italic;\n    }\n</style>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "",
+        "x": 170,
+        "y": 1240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8828bfd0f3a4d8dd",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-node-serialport": "2.0.3",
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
