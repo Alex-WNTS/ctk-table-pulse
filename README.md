@@ -5,7 +5,7 @@ A button on a restaurant table that clients can press to ask for a server and st
 ### Tier 1 requirements
 - [x] Clear creative concept: Table Pulse, a service tracker on the table for restaurant guests and floor managers
 - [ ] At least 2 different sensors from the kit: HC-SR04 ultrasonic (table occupied) + LDR (room light)
-- [ ] At least 1 output/actuator reacting to sensor data: RGB LED, LCD1602, buzzer
+- [X] At least 1 output/actuator reacting to sensor data: RGB LED, LCD1602, buzzer
 - [ ] Arduino sends data over serial (`DATA` and `EVT` messages)
 - [ ] Node-RED validates incoming messages with regex; malformed messages are ignored
 - [ ] Dashboard shows each sensor in real time with at least one chart and one gauge
