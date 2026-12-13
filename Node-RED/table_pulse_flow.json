@@ -930,8 +930,8 @@
         "type": "function",
         "z": "a1b2c3d4tp000001",
         "name": "Build table card",
-        "func": "// Runs every second: builds the \"Table 1\" card on the Live floor tab.\nconst now = Date.now();\nconst state = flow.get(\"state\") || \"IDLE\";\nconst warnS = flow.get(\"warnS\") || 30;\nconst maxS = flow.get(\"maxS\") || 60;\n\nconst card = {};\n\nif (state === \"CALLED\") {\n    const wait = Math.floor((now - flow.get(\"callStart\")) / 1000);\n    card.status = flow.get(\"callType\") === \"BILL\" ? \"Wants the bill\" : \"Calling a server\";\n    card.wait = fmt(wait);\n    if (wait < warnS)      card.color = \"#2e9e44\";   // green\n    else if (wait < maxS)  card.color = \"#e8890c\";   // orange\n    else                   card.color = \"#d63a2f\";   // red\n} else {\n    card.status = \"No call\";\n    card.wait = \"-\";\n    card.color = \"#6b5d52\";\n}\n\nconst occupied = flow.get(\"occupied\") || false;\nconst since = flow.get(\"occupiedSince\");\ncard.occupied = occupied ? \"Occupied\" : \"Free\";\ncard.occTime = occupied && since ? fmt(Math.floor((now - since) / 1000)) : \"-\";\n\nconst lastVisit = flow.get(\"lastVisit\");\ncard.sinceVisit = lastVisit ? fmt(Math.floor((now - lastVisit) / 1000)) + \" ago\" : \"No visit yet\";\n\nreturn { payload: card };\n\n// seconds -> \"1m 05s\" or \"42s\"\nfunction fmt(sec) {\n    const m = Math.floor(sec / 60);\n    const s = sec % 60;\n    return m > 0 ? m + \"m \" + String(s).padStart(2, \"0\") + \"s\" : s + \"s\";\n}\n",
-        "outputs": 1,
+        "func": "// Runs every second: builds the \"Table 1\" card on the Live floor tab.\nconst now = Date.now();\nconst state = flow.get(\"state\") || \"IDLE\";\nconst warnS = flow.get(\"warnS\") || 30;\nconst maxS = flow.get(\"maxS\") || 60;\n\nconst card = {};\nlet alert = null;   // only filled when the max wait is crossed\n\nif (state === \"CALLED\") {\n    const wait = Math.floor((now - flow.get(\"callStart\")) / 1000);\n    card.status = flow.get(\"callType\") === \"BILL\" ? \"Wants the bill\" : \"Calling a server\";\n    card.wait = fmt(wait);\n    if (wait < warnS)      card.color = \"#2e9e44\";   // green\n    else if (wait < maxS)  card.color = \"#e8890c\";   // orange\n    else                   card.color = \"#d63a2f\";   // red\n\n    // Threshold alert: notify the manager ONCE when the wait goes over the max\n    if (wait >= maxS && !flow.get(\"alertSent\")) {\n        flow.set(\"alertSent\", true);\n        alert = { topic: \"Table 1 is waiting too long!\",\n                  payload: \"Guest has been waiting \" + fmt(wait) + \" (max \" + maxS + \"s)\" };\n    }\n} else {\n    card.status = \"No call\";\n    card.wait = \"-\";\n    card.color = \"#6b5d52\";\n    flow.set(\"alertSent\", false);   // ready for the next call\n}\n\nconst occupied = flow.get(\"occupied\") || false;\nconst since = flow.get(\"occupiedSince\");\ncard.occupied = occupied ? \"Occupied\" : \"Free\";\ncard.occTime = occupied && since ? fmt(Math.floor((now - since) / 1000)) : \"-\";\n\nconst lastVisit = flow.get(\"lastVisit\");\ncard.sinceVisit = lastVisit ? fmt(Math.floor((now - lastVisit) / 1000)) + \" ago\" : \"No visit yet\";\n\nreturn [{ payload: card }, alert];   // output 2 = pop-up alert\n\n// seconds -> \"1m 05s\" or \"42s\"\nfunction fmt(sec) {\n    const m = Math.floor(sec / 60);\n    const s = sec % 60;\n    return m > 0 ? m + \"m \" + String(s).padStart(2, \"0\") + \"s\" : s + \"s\";\n}\n",
+        "outputs": 2,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
@@ -942,6 +942,9 @@
         "wires": [
             [
                 "tpl0038tp0000000"
+            ],
+            [
+                "tst0050tp0000000"
             ]
         ]
     },
@@ -1299,5 +1302,24 @@
             "node-red-node-serialport": "2.0.3",
             "node-red-dashboard": "3.6.6"
         }
+    },
+    {
+        "id": "tst0050tp0000000",
+        "type": "ui_toast",
+        "z": "a1b2c3d4tp000001",
+        "position": "top right",
+        "displayTime": "6",
+        "highlight": "#d63a2f",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "Too-late alert",
+        "x": 570,
+        "y": 820,
+        "wires": []
     }
 ]
