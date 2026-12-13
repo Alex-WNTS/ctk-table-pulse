@@ -1,6 +1,14 @@
 # ctk-table-pulse
 
 **Table Pulse**: a service tracker that sits on a restaurant table.
+## Photos
+![Setup](docs/1797185888.515634.jpg)
+![Close-up](docs/1797185897.23595.jpg)
+![SolderJob](docs/1797185879.155092.jpg)
+![NanoConnections](docs/1797185903.3346992.jpg)
+
+## Demo video
+[Watch the demo](docs/1797185862.933941.MOV)
 
 ![Wiring diagram](docs/wiring_diagram.png)
 
@@ -45,10 +53,10 @@ Node-RED turns this into a dashboard for the floor manager: live table status, r
 ### Deliverables
 - [x] `/arduino`: main sketch `table_pulse_final` + a separate test sketch for every component
 - [x] `/Node-RED`: exported `table_pulse_flow.json` + list of extra nodes (see below)
-- [ ] `/docs`: wiring diagram + at least 2 photos of the real setup
+- [X] `/docs`: wiring diagram + at least 2 photos of the real setup
 - [x] README: concept, tier, statistics explained, how to run, process & reflection
 - [x] At least 10 meaningful commits over at least 3 different weeks
-- [ ] Demo video (2–3 min), object and dashboard visible at the same time
+- [X] Demo video (2–3 min), object and dashboard visible at the same time
 
 ## Hardware
 
